@@ -92,9 +92,9 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 
 ## 5. Tecnologias utilizadas
-<p>1- Php (*Hypertext Preprocessor*)</p>
+<p>1- Linguagem de Programação PHP</p>
 
-<p>2- Android </p>
+<p>2- Linguagem de Programação Android </p>
 
 <p>3- Banco de dados Mysql</p>
 
