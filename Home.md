@@ -18,12 +18,12 @@ a) um web service para integração do ERP(Enterprise Resource Planning) com o a
 b) um aplicativo mobile para consultar informações financeiras, estoque e pedido de compras; 
 
 
-<P>Sera disponibilizado uma API que sera responsável por alimentar um banco de dados na web que sera utilizado pelo aplicativo mobile para disponibilizar as informações ao gestor. Esta API sera capaz de integrar qualquer sistema de gestão independente da linguagem utilizada, sendo necessário apenas que o sistema gere arquivos XML() no layout definido.</P>
+<P>Será disponibilizada um web service que será responsável por alimentar um banco de dados na web que será utilizado pelo aplicativo mobile para exibir as informações ao gestor. Este web service será capaz de integrar qualquer sistema de gestão independente da linguagem utilizada com o aplicativo mobile, sendo necessário apenas que o sistema gere arquivos no formato JSON(JavaScript Object Notation) conforme o layout definido.</P>
 
 
 ## 2. Motivação/Justificativa  
 
-O desenvolvimento deste projeto surgiu da necessidade de empresas terem um local que possibilite a seus clientes o acesso as informações e serviços que hoje eles só dispõem localmente na empresa, tais como, reimpressão de boletos bancários, relatórios de contas a receber ou ate mesmo a reimpressão de uma DANFE.
+O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mãos as informações de suas empresas em qualquer lugar e a qualquer hora. Foi observado que este nicho do mercado é uma crescente nos dias atuais, desta forma o projeto foi estruturado para permitir integrar com diferentes tipos de sistemas utilizando arquivo JSON por sua facilidade de desenvolvimento e utilização.
 
 ## 3. Objetivos  
 
@@ -32,7 +32,7 @@ O desenvolvimento deste projeto surgiu da necessidade de empresas terem um local
 
 
 
-<p>Desenvolver um portal em que as empresas possam disponibilizar reimpressão de boletos bancários, reimpressão de DANFE e relatórios a seus clientes. 
+<p>Desenvolver um aplicativo mobile para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas. 
 
 
 
@@ -41,19 +41,19 @@ O desenvolvimento deste projeto surgiu da necessidade de empresas terem um local
 
 <p>Para alcançar o objetivo geral sera necessário:</p>
 
-<p>1- Levantar as principais solicitações de cliente;</p>
+<p>1- Levantar as principais solicitações das empresas</p>
 
-<p>2- Levantar os tipos de documentos que as empresas possam disponibilizar;</p>
+<p>2- Desenvolver uma web service para integração do ERP com o banco de dados e do banco de dados com o aplicativo mobile</p>
 
-<p>3- Desenvolver a reimpressão de boletos bancários.</p>
+<p>3- Desenvolver um aplicativo mobile para exibir as informações armazenadas no banco de dados</p>
 
-<p>4- Desenvolver a reimpressão de DANFe.</p>
+<p>4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias</p>
 
-<p>5- Disponibilizar o download de arquivo XML da NF-e.</p>
+<p>5- Desenvolver rotina de geração e integração de arquivos JSON </p>
 
-<p>6- Desenvolver *Web Service* para troca de informações portal-empresa.</p>
+<p>6- Desenvolver controle de acesso para utilização do aplicativo.</p>
 
-<p>7- Desenvolver uma rotina para levantamento estatístico da utilização do portal.</p> 
+<p>7- Desenvolver manual com o layout dos arquivos JSON necessários para integração ERP-API-Aplicativo</p>
 
 <p>8- Escrever o relatório final.  
 
@@ -69,39 +69,37 @@ O desenvolvimento deste projeto surgiu da necessidade de empresas terem um local
 
 * ***4.2 Requisitos funcionais*** 
 
-<P>1- Cadastrar usuários;</P>
+<P>1- Persistir dados de usuários</P>
 
-<P>2- Cadastrar empresas;</P>
+<P>2- Persistir dados de empresas</P>
 
-<P>3- Criar controle de usuário;</P>
+<P>3- Persistir dados de fornecedores</P>
 
-<P>4- Reimprimir boletos bancários;</P>
+<P>4- Persistir dados de produtos</P>
 
-<P>5- Reimprimir Danfe;</P>
+<P>5- Persistir dados de posição de saldo de tanques de combustáveis</P>
 
-<P>6- Baixar arquivo XML;</P>
+<P>6- Persistir dados de menus disponíveis por cliente</P>
 
-<P>7- Gerar relatório contas a receber por cliente;</P>
-
-<P>8- Gerar relatório contas recebidas por cliente;</P>
-
+<P>7- Integrar sistemas via arquivos</P>
 
 
 * ***4.3 Requisitos não funcionais*** 
 
-<p>1- Acesso a Internet;</p>
+<p>1- Acesso a Internet </p>
 
-<p>2- Navegadores Google Chrome e ou Mozilla FireFox;</p>
+<p>2- Dispositivo mobile </p>
+
+<p>3- Sistema operacional Android (versão minima 4.4- KitKat) </p>
 
 
 ## 5. Tecnologias utilizadas
-<p>1- ASP.NET</p>
+<p>1- Php (Hypertext Preprocessor)</p>
 
-<p>2- Entity Framework</p>
+<p>2- Android </p>
 
-<p>3- Banco de dados PostgreSQL</p>
+<p>3- Banco de dados Mysql</p>
 
-<p>4- Bootstrap</p>
 
 ![Tecnologias4](http://187.7.106.14:7963/uploads/Sidnei/tcc1_portal/a74947023b/Tecnologias4.png)
 
