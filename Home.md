@@ -32,7 +32,7 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 
 
-<p>Desenvolver um aplicativo mobile para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas. 
+<p>Desenvolver um aplicativo mobile para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas. </p>
 
 
 
