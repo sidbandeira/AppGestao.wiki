@@ -1,6 +1,6 @@
 ![Logo_senac](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Logo_Senac.jpg)
 
-# Projeto S-Gestão (Aplicativo Mobile de Gestão) 
+# Projeto S-Gestão (Aplicativo *Mobile* de Gestão) 
 
 ## Informações básicas
 ##### **Aluno:** Sidnei Oliveira Bandeira  [(sid-bandeira@hotmail.com)](sid-bandeira@hotmail.com)
@@ -13,12 +13,12 @@
 
 <P>O projeto consiste em desenvolver:</P>
 
-a) um web service para integração do ERP(Enterprise Resource Planning) com o aplicativo S-Gestão; 
+a) um *web service* para integração do ERP(*Enterprise Resource Planning*) com o aplicativo S-Gestão; 
 
-b) um aplicativo mobile para consultar informações financeiras, estoque e pedido de compras; 
+b) um aplicativo *mobile* para consultar informações financeiras, estoque e geração de pedido de compras; 
 
 
-<P>Será disponibilizada um web service que será responsável por alimentar um banco de dados na web que será utilizado pelo aplicativo mobile para exibir as informações ao gestor. Este web service será capaz de integrar qualquer sistema de gestão independente da linguagem utilizada com o aplicativo mobile, sendo necessário apenas que o sistema gere arquivos no formato JSON(JavaScript Object Notation) conforme o layout definido.</P>
+<P>Será disponibilizada um *web service* que será responsável por alimentar um banco de dados na web que será utilizado pelo aplicativo mobile para exibir as informações ao gestor. Este *web service* será capaz de integrar qualquer sistema de gestão independente da linguagem utilizada com o aplicativo *mobile*, sendo necessário apenas que o sistema gere arquivos no formato JSON(*JavaScript Object Notation*) conforme o layout predefinido.</P>
 
 
 ## 2. Motivação/Justificativa  
@@ -32,7 +32,7 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 
 
-<p>Desenvolver um aplicativo mobile para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas. </p>
+<p>Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas. </p>
 
 
 
@@ -43,19 +43,17 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 <p>1- Levantar as principais solicitações das empresas</p>
 
-<p>2- Desenvolver uma web service para integração do ERP com o banco de dados e do banco de dados com o aplicativo mobile</p>
+<p>2- Desenvolver uma *web service* para integração do ERP com o banco de dados e do banco de dados com o aplicativo *mobile*</p>
 
-<p>3- Desenvolver um aplicativo mobile para exibir as informações armazenadas no banco de dados</p>
+<p>3- Desenvolver um aplicativo *mobile* para exibir as informações armazenadas no banco de dados</p>
 
 <p>4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias</p>
 
-<p>5- Desenvolver rotina de geração e integração de arquivos JSON </p>
+<p>5- Desenvolver rotina de geração e integração via arquivos JSON </p>
 
-<p>6- Desenvolver controle de acesso para utilização do aplicativo.</p>
+<p>6- Desenvolver controle de acesso para utilização do aplicativo</p>
 
-<p>7- Desenvolver manual com o layout dos arquivos JSON necessários para integração ERP-API-Aplicativo</p>
-
-<p>8- Escrever o relatório final.  </p>
+<p>7- Desenvolver manual com o layout dos arquivos JSON necessários para integração ERP - *Web service* - Aplicativo</p>
 
 
 ## 4. Levantamento de requisitos  
@@ -64,7 +62,7 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 <p>1- Observação</p>
 
-<p>2- Brainstorming</p>
+<p>2- *Brainstorming*</p>
 
 
 * ***4.2 Requisitos funcionais*** 
@@ -88,13 +86,13 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 <p>1- Acesso a Internet </p>
 
-<p>2- Dispositivo mobile </p>
+<p>2- Dispositivo *mobile* </p>
 
 <p>3- Sistema operacional Android (versão minima 4.4- KitKat) </p>
 
 
 ## 5. Tecnologias utilizadas
-<p>1- Php (Hypertext Preprocessor)</p>
+<p>1- Php (*Hypertext Preprocessor*)</p>
 
 <p>2- Android </p>
 
