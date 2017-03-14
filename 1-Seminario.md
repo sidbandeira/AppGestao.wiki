@@ -60,35 +60,35 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 
 * ***4.1. Técnicas de levantamento de requisitos utilizadas***
 
-<p>1- Observação</p>
+1- Observação
 
-<p>2- *Brainstorming*</p>
+2- *Brainstorming*
 
 
 * ***4.2 Requisitos funcionais*** 
 
-<P>1- Persistir dados de usuários</P>
+1- Persistir dados de usuários
 
-<P>2- Persistir dados de empresas</P>
+2- Persistir dados de empresas
 
-<P>3- Persistir dados de fornecedores</P>
+3- Persistir dados de fornecedores
 
-<P>4- Persistir dados de produtos</P>
+4- Persistir dados de produtos
 
-<P>5- Persistir dados de posição de saldo de tanques de combustáveis</P>
+5- Persistir dados de posição de saldo de tanques de combustáveis
 
-<P>6- Persistir dados de menus disponíveis por cliente</P>
+6- Persistir dados de menus disponíveis por cliente
 
-<P>7- Integrar sistemas via arquivos</P>
+7- Integrar sistemas via arquivos
 
 
 * ***4.3 Requisitos não funcionais*** 
 
-<p>1- Acesso a Internet </p>
+1- Acesso a Internet
 
-<p>2- Dispositivo *mobile* </p>
+2- Dispositivo *mobile* 
 
-<p>3- Sistema operacional Android (versão minima 4.4- KitKat) </p>
+3- Sistema operacional Android (versão minima 4.4- KitKat)
 
 
 ## 5. Tecnologias utilizadas
