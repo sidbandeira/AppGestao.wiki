@@ -2,7 +2,7 @@
 
 # Projeto S-Gestão (Aplicativo Mobile de Gestão) 
 
-### [1º Seminário:Projeto/ Desenvolvimento] (https://github.com/sidbandeira/AppGestao/wiki/1-Seminario)
+### [1º Seminário: Projeto/ Desenvolvimento] (https://github.com/sidbandeira/AppGestao/wiki/1-Seminario)
 
 
 ### [2º Seminário: ] (https://github.com/sidbandeira/AppGestao/wiki/2-Seminario)
