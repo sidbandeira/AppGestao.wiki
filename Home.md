@@ -101,7 +101,7 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 <p>3- Banco de dados Mysql</p>
 
 
-![Tecnologias4](http://187.7.106.14:7963/uploads/Sidnei/tcc1_portal/a74947023b/Tecnologias4.png)
+![Tecnologias4](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Linguagens.png)
 
 
 ## 6. Diagramas
