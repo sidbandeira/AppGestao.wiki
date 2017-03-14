@@ -2,10 +2,10 @@
 
 # Projeto S-Gestão (Aplicativo Mobile de Gestão) 
 
-### [1º Seminário: Apresentação/Defesa da Proposta de Projeto] (http://187.7.106.14:7963/Sidnei/tcc1_portal/wikis/Seminario_1)
+### [1º Seminário: Apresentação/Defesa da Proposta de Projeto] (https://github.com/sidbandeira/AppGestao/wiki/1-Seminario)
 
 
-### [2º Seminário: Andamento Diagramas  e Tecnologias] (http://187.7.106.14:7963/Sidnei/tcc1_portal/wikis/Seminario_2)
+### [2º Seminário: ] (https://github.com/sidbandeira/AppGestao/wiki/2-Seminario)
 
 
-### [3º Seminário: Relatório Final] (https://www.dropbox.com/s/jtp3hy23jsbr9ar/Relatorio_Final_TCC%20Aluno%20Sidnei%20Bandeira.pdf?dl=0)
+### [3º Seminário: ] https://github.com/sidbandeira/AppGestao/wiki/2-Seminario)
