@@ -13,7 +13,7 @@
 
 <P>O projeto consiste em desenvolver:</P>
 
-a) um *web service* para integração do ERP(*Enterprise Resource Planning*) com o aplicativo S-Gestão; 
+a) um *Web service* para integração do ERP(*Enterprise Resource Planning*) com o aplicativo S-Gestão; 
 
 b) um aplicativo *mobile* para consultar informações financeiras, estoque e geração de pedido de compras; 
 
