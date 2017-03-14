@@ -3,8 +3,8 @@
 # Projeto S-Gestão (Aplicativo *Mobile* de Gestão) 
 
 ## Informações básicas
-##### **Aluno:** Sidnei Oliveira Bandeira  [(sid-bandeira@hotmail.com)](sid-bandeira@hotmail.com)
-##### **Orientador:** Prof. Dr. Edécio Fernando Yepsen  
+### **Aluno:** Sidnei Oliveira Bandeira  [(sid-bandeira@hotmail.com)](sid-bandeira@hotmail.com)
+### **Orientador:** Prof. Dr. Edécio Fernando Yepsen  
 
 ## 1. Introdução
 
