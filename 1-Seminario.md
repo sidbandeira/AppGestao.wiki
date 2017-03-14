@@ -32,7 +32,7 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 
 
-<p>Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas. </p>
+Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas.
 
 
 
@@ -41,19 +41,19 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 <p>Para alcançar o objetivo geral sera necessário:</p>
 
-<p>1- Levantar as principais solicitações das empresas</p>
+1- Levantar as principais solicitações das empresas
 
-<p>2- Desenvolver uma *web service* para integração do ERP com o banco de dados e do banco de dados com o aplicativo *mobile*</p>
+2- Desenvolver uma *web service* para integração do ERP com o banco de dados e do banco de dados com o aplicativo *mobile*
 
-<p>3- Desenvolver um aplicativo *mobile* para exibir as informações armazenadas no banco de dados</p>
+3- Desenvolver um aplicativo *mobile* para exibir as informações armazenadas no banco de dados
 
-<p>4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias</p>
+4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias
 
-<p>5- Desenvolver rotina de geração e integração via arquivos JSON </p>
+5- Desenvolver rotina de geração e integração via arquivos JSON 
 
-<p>6- Desenvolver controle de acesso para utilização do aplicativo</p>
+6- Desenvolver controle de acesso para utilização do aplicativo
 
-<p>7- Desenvolver manual com o layout dos arquivos JSON necessários para integração ERP - *Web service* - Aplicativo</p>
+7- Desenvolver manual com o layout dos arquivos JSON necessários para integração ERP - *Web service* - Aplicativo
 
 
 ## 4. Levantamento de requisitos  
