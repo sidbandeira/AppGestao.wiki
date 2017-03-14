@@ -1,6 +1,6 @@
 ![Logo_senac](http://187.7.106.14:7963/uploads/Sidnei/tcc1_portal/1f7439b7d1/Logo_senac.jpg)
 
-# Projeto Aplicativo Mobile S-Gestão (Gerenciamento e Gestão) 
+# Projeto S-Gestão (Aplicativo Mobile de Gerenciamento e Gestão) 
 
 ## Informações básicas
 ##### **Aluno:** Sidnei Oliveira Bandeira  [(sid-bandeira@hotmail.com)](sid-bandeira@hotmail.com)
