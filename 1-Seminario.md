@@ -121,23 +121,19 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 ## 7. Cronograma  
 
-| Atividade | Março | Abril | Maio | Junho | Julho | Agosto | Setembro | Outubro | Novembro | Dezembro |
-|:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|:--------:|:-------:|:--------:|:--------:|
-| Desenvolver a impressão de boletos bancários |  |  |  |  | P | P |  |  |  |  |
-| Desenvolver a impressão de DANFE |  |  |  |  | P | P |  |  |  |  |
-| Desenvolver aplicação sincronizador(serviço Windows)  |  | A | P | P | P |  |  |  |  |  |
-| Desenvolver cadastro de empresas |  |  | P | P |  |  |  |  |  |  |
-| Desenvolver cadastro de usuários |  |  | P | P |  |  |  |  |  |  |
-| Desenvolver controle de usuários |  |  |  |  |  |  | P |  |  |  |
-| Desenvolver download do arquivo XML |  |  |  |  |  |  | P |  |  |  |
-| Desenvolver relatório de contas a receber por empresa |  |  |  |  |  |  |  | P | P |  |
-| Desenvolver relatório de contas a receber por cliente |  |  |  |  |  |  |  | P | P |  |
-| Desenvolver rotina de levantamento estatístico da utilização do portal |  |  |  |  |  |  |  | P |  |  |
-| Desenvolver *Web Service* |  | A | P | P | P |  |  |  |  |  |
-| Escrever relatório final |  |  | P | P | P | P | P | P | P | P |
-| Levantar as principais solicitações dos clientes | C | C |  |  |  |  |  |  |  |  |
-| Levantar os documentos que as empresas pretendem disponibilizar | C | C |  |  |  |  |  |  |  |  |
-| Modelar banco de dados | A | A | P |  |  |  |  |  |  |  |
+| Atividade | Janeiro | fevereiro | Março | Abril | Maio | Junho |
+|:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|
+| Desenvolver controle de menus por empresa |  |  |  |  | P | P |
+| Desenvolver exportação dos arquivos JSON |  |  |  |  | P | P |
+| Desenvolver importação dos arquivos JSON |  | A | P | P | P |  |
+| Desenvolver tela de Resumo de vendas |  |  | P | P |  |  |
+| Desenvolver tela de controle de tanques |  |  | P | P |  |  |
+| Desenvolver tela de informações de produtos |  |  |  |  |  |  |
+| Desenvolver tela de informações de produtos |  |  |  |  |  |  |
+| Desenvolver tela de pedido de compras |  |  |  |  |  |  |
+| Desenvolver *web service* |  |  |  |  |  |  |
+| Escrever Artigo |  |  |  |  |  |  |
+| Modelar Banco de dados |  | A | P | P | P |  |
 #### Legenda  
 A - Andamento.  
 C - Concluído.  
