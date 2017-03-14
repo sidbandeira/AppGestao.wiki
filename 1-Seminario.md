@@ -123,17 +123,17 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 | Atividade | Janeiro | fevereiro | Março | Abril | Maio | Junho |
 |:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|
-| Desenvolver controle de menus por empresa |  |  |  |  | P | P |
+| Desenvolver controle de menus por empresa |  |  |  | A |  |  |
 | Desenvolver exportação dos arquivos JSON |  |  |  |  | P | P |
-| Desenvolver importação dos arquivos JSON |  | A | P | P | P |  |
-| Desenvolver tela de Resumo de vendas |  |  | P | P |  |  |
-| Desenvolver tela de controle de tanques |  |  | P | P |  |  |
-| Desenvolver tela de informações de produtos |  |  |  |  |  |  |
-| Desenvolver tela de informações de produtos |  |  |  |  |  |  |
-| Desenvolver tela de pedido de compras |  |  |  |  |  |  |
-| Desenvolver *web service* |  |  |  |  |  |  |
-| Escrever Artigo |  |  |  |  |  |  |
-| Modelar Banco de dados |  | A | P | P | P |  |
+| Desenvolver importação dos arquivos JSON | A | A |  |  |  |  |
+| Desenvolver tela de Resumo de vendas |  |  |   | P | P |  |
+| Desenvolver tela de controle de tanques |  |  | A | A |  |  |
+| Desenvolver tela de informações de produtos |  |  |  |  | P |  |
+| Desenvolver tela de informações de produtos |  |  |  |  | P |  |
+| Desenvolver tela de pedido de compras |  |  |  |  | P |  |
+| Desenvolver *web service* | A | A | A | A |  |  |
+| Escrever Artigo |  |  | A | A | P | P |
+| Modelar Banco de dados | A | A | A | A | C |  |
 #### Legenda  
 A - Andamento.  
 C - Concluído.  
