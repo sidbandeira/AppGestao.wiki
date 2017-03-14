@@ -1,14 +1,14 @@
 ![Logo_senac](http://187.7.106.14:7963/uploads/Sidnei/tcc1_portal/1f7439b7d1/Logo_senac.jpg)
 
-# Projeto Portal Integrador 
+# Projeto Aplicativo Mobile S-Gestão (Gerenciamento e Gestão) 
 
 ## Informações básicas
 ##### **Aluno:** Sidnei Oliveira Bandeira  [(sid-bandeira@hotmail.com)](sid-bandeira@hotmail.com)
-##### **Orientador informal:** Prof. Dr. Edécio Fernando Yepsen  
+##### **Orientador:** Prof. Dr. Edécio Fernando Yepsen  
 
 ## 1. Introdução
 
-<P>O portal integrador visa disponibilizar ao consumidor de forma centralizada informações das compras por ele realizadas em determinadas empresas, possibilitando a reimpressão de boletos bancários e DANFE, emissão de relatórios de contas a receber e download do arquivo XML da NF-e (nota fiscal eletrônica) e NFC-e (nota fiscal de consumidor eletrônica).</P>
+<P>O aplicativo S-Gestão tem a finalidade de auxiliar os gestores das empresas nas tomadas de decisões, controlar estoque de mercadorias e acompanhar a movimentação financeira diária de suas empresas.</P>
 
 
 <P>O projeto consiste em desenvolver:</P>
