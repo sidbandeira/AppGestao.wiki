@@ -18,7 +18,7 @@ a) um *Web service* para integração do ERP(*Enterprise Resource Planning*) com
 b) um aplicativo *Mobile* para consultar informações financeiras, estoque e geração de pedido de compras; 
 
 
-<P>Será disponibilizada um *Web service* que será responsável por alimentar um banco de dados na web que será utilizado pelo aplicativo mobile para exibir as informações ao gestor. Este *Web service* será capaz de integrar qualquer sistema de gestão independente da linguagem utilizada com o aplicativo *Mobile*, sendo necessário apenas que o sistema gere arquivos no formato JSON(*JavaScript Object Notation*) conforme o layout predefinido.</P>
+Será disponibilizada um *Web service* que será responsável por alimentar um banco de dados na web que será utilizado pelo aplicativo mobile para exibir as informações ao gestor. Este *Web service* será capaz de integrar qualquer sistema de gestão independente da linguagem utilizada com o aplicativo *Mobile*, sendo necessário apenas que o sistema gere arquivos no formato JSON(*JavaScript Object Notation*) conforme o layout predefinido.
 
 
 ## 2. Motivação/Justificativa  
