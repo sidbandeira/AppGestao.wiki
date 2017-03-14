@@ -111,14 +111,8 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
     ###### [Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Modelo_ER.png)
     ![Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Modelo_ER.png)
     
- 
-* ***6.2 Diagrama de Classe***
 
-    ###### [Diagrama de Classe](http://187.7.106.14:7963/Sidnei/tcc1_portal/wikis/Diagrama_Classe)
-    ![Diagrama Classe](http://187.7.106.14:7963/uploads/Sidnei/tcc1_portal/c24eeef168/Diagrama_Classe.PNG)
-
-
-* ***6.3 Casos de Uso***
+* ***6.2 Casos de Uso***
 
     ###### [Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
     ![Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
