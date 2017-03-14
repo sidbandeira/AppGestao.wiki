@@ -55,7 +55,7 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 <p>7- Desenvolver manual com o layout dos arquivos JSON necessários para integração ERP-API-Aplicativo</p>
 
-<p>8- Escrever o relatório final.  
+<p>8- Escrever o relatório final.  </p>
 
 
 ## 4. Levantamento de requisitos  
