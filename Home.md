@@ -13,15 +13,12 @@
 
 <P>O projeto consiste em desenvolver:</P>
 
-a) um serviço, instalado como serviço do Windows, no servidor de dados da empresa contratante; 
+a) um web service para integração do ERP(Enterprise Resource Planning) com o aplicativo S-Gestão; 
 
-b) um Web service para integração dos sistemas; 
-
-c) um portal para consulta pelos clientes. 
+b) um aplicativo mobile para consultar informações financeiras, estoque e pedido de compras; 
 
 
-<P>A empresa disponibilizará as informações de clientes mediante seleção no próprio ERP e o serviço deverá ficar verificando se existem  dados para serem enviados ao Web service. Este por sua vez será responsável por gravar as informações em um servidor web.
-Será desenvolvido um portal onde  os clientes poderão acessar as informações disponibilizadas separadas por empresa ou de forma centralizada.</P>
+<P>Sera disponibilizado uma API que sera responsável por alimentar um banco de dados na web que sera utilizado pelo aplicativo mobile para disponibilizar as informações ao gestor. Esta API sera capaz de integrar qualquer sistema de gestão independente da linguagem utilizada, sendo necessário apenas que o sistema gere arquivos XML() no layout definido.</P>
 
 
 ## 2. Motivação/Justificativa  
