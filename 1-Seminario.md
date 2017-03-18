@@ -112,8 +112,8 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 
 * ***6.2 Casos de Uso***
 
-    ###### [Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
-    ![Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
+    ###### [Casos de Uso](https://www.dropbox.com/home/IMGTCC/Modelos?preview=CasosUso.png)
+    ![Casos de Uso](https://www.dropbox.com/home/IMGTCC/Modelos?preview=CasosUso.png)
 
 
 
