@@ -106,13 +106,11 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 
 * ***6.1 Modelo ER***
 
-    ###### [Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/ModeloER.png)
-    ![Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/ModeloER.png)
+    ![Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Modelo_ER.png)
     
 
 * ***6.2 Casos de Uso***
 
-    ###### [Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
     ![Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
 
 
