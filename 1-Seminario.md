@@ -129,4 +129,4 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 | Desenvolver *web service* | A | A | A | A |  |  |
 | Escrever Artigo |  |  | A | A | P | P |
 | Modelar Banco de dados | A | A | A | A | A |  |
-# Legenda:  A - Andamento. C - Concluído. P - Previsão.   
+##### Legenda:  A - Andamento. C - Concluído. P - Previsão.   
