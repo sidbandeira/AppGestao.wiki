@@ -127,6 +127,6 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 | Desenvolver tela de informações de produtos |  |  |  |  | P |  |
 | Desenvolver tela de pedido de compras |  |  |  |  | P |  |
 | Desenvolver *web service* | A | A | A | A |  |  |
-| Escrever Artigo |  |  | A | A | P | P |
+| Escrever Artigo |  |  |  | A | P | P |
 | Modelar Banco de dados | A | A | A | A | A |  |
 #####        Legenda:  A - Andamento. C - Concluído. P - Previsão.   
