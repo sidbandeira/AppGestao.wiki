@@ -121,7 +121,7 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 |:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|
 | Desenvolver controle de menus por empresa |  |  |  | A |  |  |
 | Desenvolver exportação dos arquivos JSON |  |  |  |  | P | P |
-| Desenvolver importação dos arquivos JSON | A | A |  |  |  |  |
+| Desenvolver importação dos arquivos JSON (Persistir dados)| A | A |  |  |  |  |
 | Desenvolver tela de Resumo de vendas |  |  |   | P | P |  |
 | Desenvolver tela de controle de tanques |  |  | A | A |  |  |
 | Desenvolver tela de informações de produtos |  |  |  |  | P |  |
