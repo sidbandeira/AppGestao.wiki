@@ -130,6 +130,4 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 | Escrever Artigo |  |  | A | A | P | P |
 | Modelar Banco de dados | A | A | A | A | A |  |
 #### Legenda  
-A - Andamento.  
-C - Concluído.  
-P - Previsão.   
+A - Andamento. C - Concluído. P - Previsão.   
