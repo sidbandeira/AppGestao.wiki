@@ -1,6 +1,6 @@
 ![Logo_senac](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Logo_Senac.jpg)
 
-# Projeto S-Gestão (Aplicativo *Mobile* de Gestão) 
+# Projeto S-Gestão (Aplicativo Móvel de Gestão) 
 
 ## Informações básicas
 ### **Aluno:** Sidnei Oliveira Bandeira  [(sid-bandeira@hotmail.com)](sid-bandeira@hotmail.com)
@@ -15,15 +15,15 @@
 
 a) um *Web service* para integração do ERP(*Enterprise Resource Planning*) com o aplicativo S-Gestão; 
 
-b) um aplicativo *mobile* para consultar informações financeiras, estoque e geração de pedido de compras; 
+b) um aplicativo móvel para consultar informações financeiras, estoque e geração de pedido de compras; 
 
 
-Será disponibilizada um *web service* que será responsável por alimentar um banco de dados na web que será utilizado pelo aplicativo *mobile* para exibir as informações ao gestor. Este *web service* será capaz de integrar qualquer sistema de gestão independente da linguagem utilizada com o aplicativo *mobile*, sendo necessário apenas que o sistema gere arquivos no formato JSON(*JavaScript Object Notation*) conforme o layout predefinido.
+Será disponibilizado um *web service* que será responsável por alimentar um banco de dados na web que será utilizado pelo aplicativo para exibir as informações ao gestor. Este *web service* será capaz de integrar qualquer sistema de gestão independente da linguagem utilizada com o aplicativo móvel, sendo necessário apenas que o sistema gere arquivos no formato JSON(*JavaScript Object Notation*) conforme o layout predefinido.
 
 
 ## 2. Motivação/Justificativa  
 
-O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mãos as informações de suas empresas em qualquer lugar e a qualquer hora. Foi observado que este nicho do mercado é uma crescente nos dias atuais, desta forma o projeto foi estruturado para permitir integrar com diferentes tipos de sistemas utilizando arquivo JSON por sua facilidade de desenvolvimento e utilização.
+O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mãos as informações de suas empresas em qualquer lugar e a qualquer hora. Foi observado que este nicho do mercado é uma crescente nos dias atuais, desta forma o projeto foi estruturado para permitir a integração com diferentes tipos de sistemas utilizando arquivo JSON por sua facilidade de desenvolvimento e utilização.
 
 ## 3. Objetivos  
 
@@ -32,7 +32,7 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 
 
 
-Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas.
+Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas.
 
 
 
@@ -43,9 +43,9 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 
 1- Levantar as principais solicitações das empresas
 
-2- Desenvolver uma *web service* para integração do ERP com o banco de dados e do banco de dados com o aplicativo *mobile*
+2- Desenvolver uma *web service* para integração do ERP com o banco de dados e do banco de dados com o aplicativo móvel
 
-3- Desenvolver um aplicativo *mobile* para exibir as informações armazenadas no banco de dados
+3- Desenvolver um aplicativo móvel para exibir as informações armazenadas no banco de dados
 
 4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias empresa fornecedor
 
@@ -86,7 +86,7 @@ Desenvolver um aplicativo *mobile* para auxiliar as tomadas de decisões e contr
 
 1- Acesso a Internet
 
-2- Dispositivo *mobile* 
+2- Dispositivo móvel(*smartphone* e/ou *tablet*) 
 
 3- Sistema operacional Android (versão minima 4.4- KitKat)
 
