@@ -8,7 +8,7 @@
 
 ## 1. Introdução
 
-<P>O aplicativo S-Gestão tem a finalidade de auxiliar os gestores das empresas nas tomadas de decisões, controlar estoque de mercadorias e acompanhar a movimentação financeira diária de suas empresas.</P>
+<P>O aplicativo S-Gestão tem a finalidade de auxiliar o gestor de empresas nas tomadas de decisões, controlar estoque de mercadorias e acompanhar a movimentação financeira diária de suas empresas.</P>
 
 
 <P>O projeto consiste em desenvolver:</P>
