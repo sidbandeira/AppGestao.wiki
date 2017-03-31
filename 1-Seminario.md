@@ -47,7 +47,7 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 3- Desenvolver um aplicativo móvel para exibir as informações armazenadas no banco de dados
 
-4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias empresa fornecedor
+4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias empresa-fornecedor
 
 5- Desenvolver rotina de geração e integração via arquivos JSON 
 
