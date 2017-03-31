@@ -75,7 +75,7 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 4- Persistir dados de produtos
 
-5- Persistir dados de posição de saldo de tanques de combustáveis
+5- Persistir dados de posição de saldo de tanques de combustíveis
 
 6- Persistir dados de menus disponíveis por cliente
 
