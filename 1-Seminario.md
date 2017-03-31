@@ -88,7 +88,7 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 2- Dispositivo móvel(*smartphone* e/ou *tablet*) 
 
-3- Sistema operacional Android (versão minima 4.4- KitKat)
+3- Sistema operacional Android (versão mínima 4.4- KitKat)
 
 
 ## 5. Tecnologias utilizadas
