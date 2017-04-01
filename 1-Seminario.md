@@ -4,7 +4,7 @@
 
 ## Informações básicas
 ### **Aluno:** Sidnei Oliveira Bandeira  [(sid-bandeira@hotmail.com)](sid-bandeira@hotmail.com)
-### **Orientador:** Prof. Dr. Edécio Fernando Yepsen  
+### **Orientador:** Prof. Dr. Edécio Fernando Iepsen  
 
 ## 1. Introdução
 
