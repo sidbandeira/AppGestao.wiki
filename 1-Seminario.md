@@ -28,7 +28,7 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 ## 3. Objetivos  
 
 
-* ***3.1  Objetivo Geral***
+* ***Objetivo Geral***
 
 
 
@@ -36,7 +36,7 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 
 
-* ***3.2 Objetivo Específico***  
+* ***Objetivo Específico***  
 
 
 <p>Para alcançar o objetivo geral sera necessário:</p>
@@ -47,7 +47,7 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 3- Desenvolver um aplicativo móvel para exibir as informações armazenadas no banco de dados
 
-4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias      empresa-fornecedor
+4- Desenvolver uma rotina de lançamento de pedido de compra de mercadorias empresa-fornecedor
 
 5- Desenvolver rotina de geração e integração via arquivos JSON 
 
@@ -58,14 +58,14 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 ## 4. Levantamento de requisitos  
 
-* ***4.1. Técnicas de levantamento de requisitos utilizadas***
+* ***Técnicas de levantamento de requisitos utilizadas***
 
 1- Observação
 
 2- *Brainstorming*
 
 
-* ***4.2 Requisitos funcionais*** 
+* ***Requisitos funcionais*** 
 
 1- Persistir dados de usuários
 
@@ -82,7 +82,7 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 7- Integrar sistemas via arquivos
 
 
-* ***4.3 Requisitos não funcionais*** 
+* ***Requisitos não funcionais*** 
 
 1- Acesso a Internet
 
@@ -104,12 +104,12 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 ## 6. Diagramas
 
-* ***6.1 Modelo ER***
+* ***Modelo ER***
 
     ![Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Modelo_ER.png)
     
 
-* ***6.2 Casos de Uso***
+* ***Casos de Uso***
 
     ![Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
 
