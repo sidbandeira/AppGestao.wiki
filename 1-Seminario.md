@@ -109,6 +109,9 @@ Para o desenvolvimento do projeto foram utilizadas as linguagens de programaçã
 ![Tecnologias4](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Linguagens.png)
 
 
+                 Figura 1 - Tecnologias
+
+
 ## 6. Diagramas
 
 * ***Modelo ER***
@@ -123,7 +126,7 @@ Na Figura 2 temos o modelo de entidade e relacionamento utilizado no projeto
 
 
     
-Figura 2 - Modelo de Entidade e Relacionamento
+                 Figura 2 - Modelo de Entidade e Relacionamento
 
 * ***Casos de Uso***
 
@@ -135,7 +138,7 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 ![Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
 
 
- Figura 3 - Diagrama de Casos de Uso
+                Figura 3 - Diagrama de Casos de Uso
 
 
 
