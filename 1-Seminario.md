@@ -146,14 +146,14 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 
 | Atividade | Janeiro | fevereiro | Março | Abril | Maio | Junho |
 |:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|
-| Desenvolver controle de menus por empresa |  |  |  | A |  |  |
-| Desenvolver exportação dos arquivos JSON |  |  |  |  | P | P |
-| Desenvolver importação dos arquivos JSON (Persistir dados)| A | A |  |  |  |  |
+| Desenvolver controle de menus por empresa |  |  |  | C |  |  |
+| Desenvolver exportação de dados |  |  |  |  | P | P |
+| Desenvolver importação dos arquivos JSON (Persistir dados)| A | A | A | A | C |  |
 | Desenvolver tela de Resumo de vendas |  |  |   | P | P |  |
 | Desenvolver tela de controle de tanques |  |  | A | A |  |  |
 | Desenvolver tela de informações de produtos |  |  |  |  | P |  |
-| Desenvolver tela de pedido de compras |  |  |  |  | P |  |
-| Desenvolver *web service* | A | A | A | A |  |  |
+| Desenvolver tela de pedido de compras |  |  |  |A | C |  |
+| Desenvolver *web service* | A | A | A | A | A |  |
 | Escrever Artigo |  |  |  | A | P | P |
 | Modelar Banco de dados | A | A | A | A | A |  |
 #####        Legenda:  A - Andamento. C - Concluído. P - Previsão.   
