@@ -146,7 +146,7 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 
 | Atividade | Janeiro | fevereiro | Março | Abril | Maio | Junho |
 |:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|
-| Desenvolver controle de menus por empresa |  |  |  | C |  |  |
+| Desenvolver controle de menus por empresa |  | A | A | C |  |  |
 | Desenvolver exportação de dados |  |  |  |  | P | P |
 | Desenvolver importação dos arquivos JSON (Persistir dados)| A | A | A | A | C |  |
 | Desenvolver tela de Resumo de vendas |  |  |   | P | P |  |
