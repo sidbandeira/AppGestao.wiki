@@ -141,8 +141,15 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
                 Figura 3 - Diagrama de Casos de Uso
 
 
+## 7. Artigo  
 
-## 7. Cronograma  
+![Casos de Uso](hWSgestao/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
+
+## 8. Considerações da Banca
+
+* Ajustes na WiKi
+
+## 9. Cronograma  
 
 | Atividade | Janeiro | fevereiro | Março | Abril | Maio | Junho |
 |:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|
