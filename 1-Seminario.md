@@ -122,7 +122,7 @@ Na Figura 2 temos o modelo de entidade e relacionamento utilizado no projeto
 
 
 
-![Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Modelo_ER.png)
+[1º Seminário: Projeto/ Desenvolvimento] (https://github.com/sidbandeira/AppGestao/wiki/1-Seminario)
 
 
     
