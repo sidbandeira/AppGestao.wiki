@@ -114,11 +114,12 @@ Para o desenvolvimento do projeto foram utilizadas as linguagens de programaçã
 * ***Modelo ER***
 
 
+
 Na Figura 2 temos o modelo de entidade e relacionamento utilizado no projeto
 
 
 
-    ![Figura 2 - Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Modelo_ER.png)
+![Modelo ER](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Modelo_ER.png)
 
 
     
