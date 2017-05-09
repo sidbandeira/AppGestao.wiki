@@ -121,10 +121,6 @@ Para o desenvolvimento do projeto foram utilizadas as linguagens de programaçã
 Na Figura 2 temos o modelo de entidade e relacionamento utilizado no projeto
 
 
-
-[1º Seminário: Projeto/ Desenvolvimento] (https://github.com/sidbandeira/AppGestao/wiki/1-Seminario)
-
-
     
                  Figura 2 - Modelo de Entidade e Relacionamento
 
@@ -143,7 +139,9 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 
 ## 7. Artigo  
 
-![Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
+[Artigo](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
+
+
 
 ## 8. Considerações da Banca
 
