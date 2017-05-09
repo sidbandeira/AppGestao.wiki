@@ -28,8 +28,10 @@ O desenvolvimento deste projeto surgiu da necessidade dos gestores terem em mão
 ## 3. Objetivos  
 
 
-* ***Objetivo Geral***
+Para o desenvolvimento deste projeto foram observados os seguinte objetivos:
 
+
+* ***Objetivo Geral***
 
 
 Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e controle das movimentações financeiras e estoque de empresas.
@@ -39,7 +41,7 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 * ***Objetivo Específico***  
 
 
-<p>Para alcançar o objetivo geral sera necessário:</p>
+<p>Para alcançar o objetivo geral será necessário:</p>
 
 1- Levantar as principais solicitações das empresas
 
@@ -57,6 +59,8 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 
 ## 4. Levantamento de requisitos  
+
+Nesta etapa será abordada as técnicas de levantamento de requisitos bem como os requisitos funcionais e não funcionais.
 
 * ***Técnicas de levantamento de requisitos utilizadas***
 
@@ -92,6 +96,9 @@ Desenvolver um aplicativo móvel para auxiliar as tomadas de decisões e control
 
 
 ## 5. Tecnologias utilizadas
+
+Para o desenvolvimento do projeto foram utilizadas as linguagens de programação e banco de dados a seguir
+
 <p>1- Linguagem de Programação PHP</p>
 
 <p>2- Linguagem de Programação Android </p>
