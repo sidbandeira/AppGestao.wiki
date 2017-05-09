@@ -123,7 +123,7 @@ Na Figura 2 temos o modelo de entidade e relacionamento utilizado no projeto
 
 
     
-Figura 2
+Figura 2 - Modelo de Entidade e Relacionamento
 
 * ***Casos de Uso***
 
@@ -135,7 +135,7 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 ![Casos de Uso](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/CasosUso.png)
 
 
-Figura 3
+ Figura 3 - Diagrama de Casos de Uso
 
 
 
