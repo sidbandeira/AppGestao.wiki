@@ -139,7 +139,7 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 
 ## 7. Artigo  
 
-[Artigo](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
+[https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
 
 
 
