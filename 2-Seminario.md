@@ -13,9 +13,9 @@
 
 <P>O projeto consiste em desenvolver:</P>
 
-a) um *Web service* para integração do ERP(*Enterprise Resource Planning*) com o aplicativo S-Gestão; 
+1- um *Web service* para integração do ERP(*Enterprise Resource Planning*) com o aplicativo S-Gestão; 
 
-b) um aplicativo móvel para consultar informações financeiras, estoque e geração de pedido de compras; 
+2- um aplicativo móvel para consultar informações financeiras, estoque e geração de pedido de compras; 
 
 
 Será disponibilizado um *web service* que será responsável por alimentar um banco de dados na web que será utilizado pelo aplicativo para exibir as informações ao gestor. Este *web service* será capaz de integrar qualquer sistema de gestão independente da linguagem de programação utilizada, sendo necessário apenas que o sistema gere arquivos no formato JSON(*JavaScript Object Notation*) conforme o layout predefinido.
