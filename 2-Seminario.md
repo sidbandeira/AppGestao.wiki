@@ -136,18 +136,20 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 
                 Figura 3 - Diagrama de Casos de Uso
 
+## 7. Demonstração do Sistema  
 
-## 7. Artigo  
+
+## 8. Artigo  
 
 [https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
 
 
 
-## 8. Considerações da Banca
+## 9. Considerações da Banca
 
 * Ajustes na WiKi
 
-## 9. Cronograma  
+## 10. Cronograma  
 
 | Atividade | Janeiro | fevereiro | Março | Abril | Maio | Junho |
 |:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|
