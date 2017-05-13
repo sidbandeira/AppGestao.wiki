@@ -97,7 +97,7 @@ Nesta etapa será abordada as técnicas de levantamento de requisitos bem como o
 
 ## 5. Tecnologias utilizadas
 
-Para o desenvolvimento do projeto foram utilizadas as linguagens de programação e banco de dados a seguir
+Para o desenvolvimento do projeto foram utilizadas as linguagens de programação e banco de dados a seguir conforme figura 1
 
 <p>1- Linguagem de Programação PHP</p>
 
