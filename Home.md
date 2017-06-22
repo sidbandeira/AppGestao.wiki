@@ -154,13 +154,12 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 | Atividade | Janeiro | fevereiro | Março | Abril | Maio | Junho |
 |:----------------------------------------------------------------------:|:-----:|:-----:|:----:|:-----:|:-----:|:------:|
 | Desenvolver controle de menus por empresa |  | A | A | C |  |  |
-| Desenvolver exportação de dados |  |  |  |  | P | P |
-| Desenvolver importação dos arquivos JSON (Persistir dados)| A | A | A | A | C |  |
-| Desenvolver tela de Resumo de vendas |  |  |   | P | P |  |
-| Desenvolver tela de controle de tanques |  |  | A | A |  |  |
-| Desenvolver tela de informações de produtos |  |  |  |  | P |  |
+| Desenvolver importação dos arquivos JSON/XML (Persistir dados)| A | A | A | A | C |  |
+| Desenvolver tela de Resumo de vendas |  |  |   | P | C |  |
+| Desenvolver tela de controle de tanques |  |  | A | C |  |  |
+| Desenvolver tela de informações de produtos |  |  |  |  | P | C |
 | Desenvolver tela de pedido de compras |  |  |  |A | C |  |
-| Desenvolver *web service* | A | A | A | A | A |  |
-| Escrever Artigo |  |  |  | A | P | P |
-| Modelar Banco de dados | A | A | A | A | A |  |
+| Desenvolver *web service* | A | A | A | A | A | C |
+| Escrever Artigo |  |  |  | A | A | C |
+| Modelar Banco de dados | A | A | A | A | A | C |
 #####        Legenda:  A - Andamento. C - Concluído. P - Previsão.   
