@@ -144,6 +144,10 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 [https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
 
 
+[https://github.com/sidbandeira/WSgestao/blob/master/DocJava/index.html]
+(https://github.com/sidbandeira/WSgestao/blob/master/DocJava/index.html)
+
+
 
 ## 9. Considerações da Banca
 
