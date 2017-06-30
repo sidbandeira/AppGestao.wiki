@@ -141,14 +141,21 @@ A Figura 3 representa o diagrama de casos de uso, onde temos um ator e as funcio
 
 ## 8. Artigo/Documentação/APK  
 
-[https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf](https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
+[https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf]
 
 
-[https://github.com/sidbandeira/WSgestao/blob/master/DocJava/index.html]
+(https://github.com/sidbandeira/WSgestao/blob/master/imgApresentacao/Artigo_SGestao_SidneiBandeira.pdf)
+
+
+[Documentação]
+
+
 (https://github.com/sidbandeira/WSgestao/blob/master/DocJava/index.html)
 
 
 [APK do Aplicativo]
+
+
 (https://drive.google.com/open?id=0B1TgrRDpr_Y-cXktWXg4ZXdkZXM)
 
 
